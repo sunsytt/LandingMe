@@ -1,60 +1,52 @@
-# Sunsytt Journal
+# Katia · Portafolio (landing)
 
-Blog personal donde documento lo que aprendo mientras construyo proyectos.
+Landing page personal, enlaza a mi blog, **Sunsytt Journal**.
 
-**Sitio publicado:** <https://sunsytt.github.io>
+- **Blog:** <https://sunsytt.github.io>
+- **Demo de la landing:** <https://sunsytt.github.io/LandingMe/>
 
-## Páginas
-
-| Ruta | Descripción |
-| --- | --- |
-| `/` | Inicio: presentación, artículo destacado, últimos artículos y carrusel «Seguir leyendo» |
-| `/blog` | Listado de todos los artículos |
-| `/blog/[slug]` | Artículo con portada, índice lateral fijo, etiquetas, botones para compartir, navegación anterior/siguiente y artículos recientes |
-| `/proyectos` | Tarjetas que giran al hacer clic para mostrar de qué trata cada proyecto |
-| `/sobre-mi` | Presentación, habilidades y línea de tiempo de experiencia |
-| `/contacto` | Tarjetas de contacto y formulario |
 
 ## Tecnologías
 
-- [Astro](https://astro.build/) 4 con colecciones de contenido validadas con Zod
-- [Tailwind CSS](https://tailwindcss.com/) 3 y `@tailwindcss/typography`
-- TypeScript
-- `@astrojs/sitemap` y etiquetas SEO propias (Open Graph, canonical)
-- Despliegue con GitHub Pages
+- **HTML5** semántico y accesible (`aria-*`, orden de encabezados, `alt`).
+- **CSS** modular, sin frameworks: variables, patrones hechos solo con CSS y diseño responsive.
+- **JavaScript** sin librerías, para el acordeón de proyectos y el año del footer.
+- **Tipografías:** Fraunces y Figtree (Google Fonts).
+- **Logos:** [Simple Icons](https://simpleicons.org/) (CC0) y algunos íconos propios.
 
 ## Estructura
 
 ```
 .
-├── public/
-│   ├── images/            # imágenes de artículos, proyectos y banners
-│   │   └── banners/       # imagen de fondo de cada banner de sección
-│   ├── favicon.svg
-│   └── robots.txt
-├── src/
-│   ├── components/        # Navbar, Footer, Hero, PageBanner, ArticleCard, ProjectFlip, Cover, SEO…
-│   ├── content/
-│   │   ├── blog/          # artículos en Markdown
-│   │   └── config.ts      # esquema de los artículos
-│   ├── layouts/           # BaseLayout y BlogLayout
-│   ├── lib/utils.ts       # tiempo de lectura, fechas y patrones
-│   ├── pages/             # rutas del sitio
-│   └── styles/global.css
-├── astro.config.mjs
-└── tailwind.config.mjs    # paleta de colores y tipografías
+├── index.html
+├── css/
+│   ├── variables.css      # paleta de colores
+│   ├── base.css           # reset, tipografía y estructura
+│   ├── patterns.css       # patrones de fondo (puntos, cuadros, rayas)
+│   ├── buttons.css
+│   ├── header.css
+│   ├── hero.css
+│   ├── marquee.css
+│   ├── explore.css
+│   ├── about.css
+│   ├── technologies.css
+│   ├── projects.css
+│   ├── blog-banner.css
+│   ├── contact.css
+│   ├── footer.css
+│   └── responsive.css
+├── js/
+│   ├── projects.js        # acordeón de proyectos
+│   └── footer.js          # año actual
+└── img/
+    └── tech/              # logos en SVG
 ```
 
-## Cómo ejecutarlo
+## Cómo verla en local
 
-Requiere Node.js 18.17 o superior.
+No necesita instalación. Abre `index.html` en el navegador, o usa un servidor local:
 
 ```bash
-npm install        # instala dependencias
-npm run dev        # servidor de desarrollo en http://localhost:4321
-npm run build      # revisa tipos y genera el sitio en dist/
-npm run preview    # previsualiza la versión compilada
+npx serve .
 ```
-
-
 
