@@ -1,24 +1,27 @@
-/* Botones y foco de teclado */
+/* Botones */
 
 .btn {
   display: inline-block;
-  background: var(--btn);
-  color: var(--btntext);
-  padding: 11px 22px;
+  background: var(--night);
+  color: var(--cream);
+  padding: 11px 24px;
   border-radius: 999px;
   text-decoration: none;
-  font-weight: 500;
-  font-size: .95rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.03em;
+}
+
+.btn:hover {
+  background: var(--rose);
 }
 
 .btn.alt {
   background: transparent;
-  color: var(--ink);
-  border: 1px solid var(--ink);
+  color: var(--night);
+  border: 2px solid var(--night);
 }
 
-a:focus-visible,
-.btn:focus-visible {
-  outline: 3px solid var(--ink);
-  outline-offset: 3px;
+.btn.alt:hover {
+  background: var(--blush);
 }

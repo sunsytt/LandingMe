@@ -1,60 +1,57 @@
-/* Sección Sobre mí */
-
-section {
-  padding: 88px 0;
-}
+/* Sobre mí */
 
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: var(--card);
-  border: 1px solid var(--line);
+  padding: 0;
 }
 
-.split .text {
-  padding: 48px;
+.split .left {
+  background: var(--rose);
+  display: grid;
+  place-items: center;
+  padding: 56px 24px;
 }
 
-.split .text h2 {
-  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-  margin-bottom: 20px;
+.frame {
+  width: min(300px, 100%);
+  aspect-ratio: 4 / 5;
+  padding: 12px;
+  border: 2px solid var(--night);
+  background: var(--cream);
+  border-radius: 6px;
+  box-shadow: 8px 8px 0 var(--blush);
 }
 
-.split .text p {
-  color: var(--muted);
-  max-width: 52ch;
-  margin: 0 0 14px;
+.frame div {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--night);
+  font: 600 7rem Fraunces, serif;
 }
 
-.split .art {
-  background: linear-gradient(160deg, var(--sky), var(--sky2));
-  min-height: 320px;
-  position: relative;
+.split .right {
+  background: var(--blush);
+  padding: 64px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
 }
 
-.split .art .s {
-  background: var(--bg);
+.split h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
-.a1 {
-  width: 150px;
-  height: 150px;
-  left: 22%;
-  bottom: 24%;
+.split p {
+  margin: 0;
+  max-width: 50ch;
 }
 
-.a2 {
-  width: 100px;
-  height: 100px;
-  left: 46%;
-  bottom: 24%;
-  background: var(--pebble) !important;
-}
-
-.a3 {
-  width: 60px;
-  height: 60px;
-  left: 22%;
-  bottom: calc(24% + 150px);
-  background: var(--stone) !important;
+.split .btn {
+  align-self: flex-start;
+  margin-top: 8px;
 }

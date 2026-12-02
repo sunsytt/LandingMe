@@ -1,110 +1,103 @@
-/* Portada y escena decorativa */
+/* Portada */
 
 .hero {
-  background: linear-gradient(180deg, var(--sky), var(--sky2));
+  padding: 72px 0;
   overflow: hidden;
 }
 
 .hero .wrap {
   display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 24px;
-  align-items: end;
-  min-height: 520px;
-  padding-top: 64px;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero .card {
+  background: var(--cream);
+  border: 2px solid var(--night);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 8px 8px 0 var(--rose);
 }
 
 .hero h1 {
-  font-size: clamp(2.6rem, 6vw, 4.6rem);
-  max-width: 12ch;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 .hero p {
-  max-width: 46ch;
-  color: var(--ink);
-  font-size: 1.1rem;
-  margin: 20px 0 28px;
+  margin: 18px 0 26px;
+  font-size: 1.08rem;
+  max-width: 44ch;
 }
 
-.hero .actions {
+.actions {
   display: flex;
   gap: 12px;
   flex-wrap: wrap;
-  padding-bottom: 64px;
 }
 
+/* Escena decorativa: ventana de navegador y estrellas */
 .scene {
   position: relative;
-  height: 420px;
+  height: 380px;
 }
 
-.floor {
+.window {
   position: absolute;
-  left: -40px;
-  right: -40px;
-  bottom: 0;
-  height: 70px;
-  background: var(--bg);
-  opacity: .55;
+  inset: 40px 30px 30px 10px;
+  background: var(--cream);
+  border: 2px solid var(--night);
+  border-radius: 16px;
+  overflow: hidden;
+  transform: rotate(-3deg);
+  box-shadow: 8px 8px 0 var(--sage);
 }
 
-.s {
+.window .bar {
+  display: flex;
+  gap: 6px;
+  padding: 10px 14px;
+  background: var(--blush);
+  border-bottom: 2px solid var(--night);
+}
+
+.window .bar i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--night);
+}
+
+.window .block {
   position: absolute;
-  border-radius: 50%;
+  border-radius: 10px;
 }
 
-.s1 {
-  width: 190px;
-  height: 170px;
-  left: 30px;
-  bottom: 60px;
-  background: var(--pebble);
-  border-radius: 48% 52% 46% 54%;
+.block.b1 { left: 16px; right: 16px; top: 58px; height: 70px; background: var(--sky); }
+.block.b2 { left: 16px; top: 146px; width: 44%; height: 110px; background: var(--rose); }
+.block.b3 { right: 16px; top: 146px; width: 44%; height: 110px; background: var(--sage); }
+
+.star {
+  position: absolute;
+  fill: var(--rose);
 }
 
-.s2 {
-  width: 130px;
-  height: 110px;
-  left: 60px;
-  bottom: 210px;
-  background: var(--bg);
-  border-radius: 50%;
-}
-
-.s3 {
-  width: 92px;
-  height: 92px;
-  right: 40px;
-  bottom: 60px;
-  background: var(--sky2);
-  border: 6px solid var(--bg);
-}
-
-.s4 {
-  width: 10px;
-  height: 300px;
-  right: 150px;
-  bottom: 62px;
-  background: var(--ink);
-  border-radius: 6px;
-}
-
-.s5 {
+.star.s1 {
   width: 110px;
-  height: 62px;
-  right: 100px;
-  bottom: 340px;
-  background: var(--stone);
-  border-radius: 60px 60px 10px 10px;
+  right: -6px;
+  top: -4px;
+  animation: spin 30s linear infinite;
 }
 
-.stem {
-  position: absolute;
-  width: 6px;
-  height: 150px;
-  left: 150px;
-  bottom: 210px;
-  background: var(--stone);
-  border-radius: 3px;
-  transform: rotate(14deg);
+.star.s2 {
+  width: 60px;
+  left: 0;
+  bottom: 0;
+  fill: var(--sky);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
 }
