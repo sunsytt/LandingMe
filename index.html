@@ -3,32 +3,41 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Katia · Desarrollo Frontend</title>
-    <meta name="description" content="Katia, estudiante de la UPChiapas especializada en desarrollo Frontend, autora de Frontend Diary.">
+    <title>Katia · Desarrollo de Software</title>
+    <meta name="description" content="Portafolio de Katia, estudiante de Tecnologías de la Información e Innovación Digital en la UPChiapas. Proyectos de desarrollo web, frontend y aplicaciones móviles.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/patterns.css">
     <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/marquee.css">
+    <link rel="stylesheet" href="css/explore.css">
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/technologies.css">
     <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/blog-banner.css">
     <link rel="stylesheet" href="css/contact.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
   </head>
 
   <body>
+    <p class="announcement">
+      <a href="https://sunsytt.github.io">Sunsytt Journal: mi bitácora de desarrollo →</a>
+    </p>
+
     <header>
       <div class="wrap">
-        <a class="logo" href="#inicio">Katia</a>
+        <a class="logo" href="#inicio">✶</a>
         <nav aria-label="Principal">
           <a href="#sobre-mi">Sobre mí</a>
           <a href="#tecnologias">Tecnologías</a>
           <a href="#proyectos">Proyectos</a>
+          <a href="https://sunsytt.github.io">Blog</a>
           <a href="#contacto">Contacto</a>
         </nav>
         <a class="btn" href="#contacto">Escríbeme</a>
@@ -36,142 +45,269 @@
     </header>
 
     <main>
-      <div class="hero" id="inicio">
+      <section class="hero p-check" id="inicio">
         <div class="wrap">
-          <div>
-            <h1>Interfaces claras, construidas paso a paso</h1>
-            <p>Soy Katia, estudiante de la UPChiapas especializada en desarrollo Frontend. Documento lo que aprendo en Frontend Diary.</p>
+          <div class="card">
+            <h1>Diseño, desarrollo y aprendizaje continuo</h1>
+            <p>
+              Soy Katia, estudiante de Tecnologías de la Información e Innovación Digital en la UPChiapas. Me interesa crear experiencias digitales claras y funcionales, y compartir lo que aprendo mientras desarrollo proyectos web y móviles.
+            </p>
             <div class="actions">
               <a class="btn" href="#proyectos">Ver mis proyectos</a>
               <a class="btn alt" href="#contacto">Contacto</a>
             </div>
           </div>
           <div class="scene" aria-hidden="true">
-            <div class="stem"></div>
-            <div class="s s2"></div>
-            <div class="s s1"></div>
-            <div class="s s4"></div>
-            <div class="s s5"></div>
-            <div class="s s3"></div>
-            <div class="floor"></div>
+            <div class="window">
+              <div class="bar"><i></i><i></i><i></i></div>
+              <div class="block b1"></div>
+              <div class="block b2"></div>
+              <div class="block b3"></div>
+            </div>
+            <svg class="star s1" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0l11 27 27-11-11 27 27 11-27 11 11 27-27-11-11 27-11-27-27 11 11-27L0 50l27-11L16 12l27 11z"/></svg>
+            <svg class="star s2" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0l11 27 27-11-11 27 27 11-27 11 11 27-27-11-11 27-11-27-27 11 11-27L0 50l27-11L16 12l27 11z"/></svg>
           </div>
+        </div>
+      </section>
+
+      <div class="marquee dark">
+        <div class="track">
+          <span>Katia ✿</span><span>Desarrollo web ✿</span><span>React ✿</span><span>Astro ✿</span><span>Android ✿</span>
+          <span aria-hidden="true">Katia ✿</span><span aria-hidden="true">Desarrollo web ✿</span><span aria-hidden="true">React ✿</span><span aria-hidden="true">Astro ✿</span><span aria-hidden="true">Android ✿</span>
         </div>
       </div>
 
-      <section id="sobre-mi">
+      <section id="explora">
         <div class="wrap">
-          <div class="split">
-            <div class="text">
-              <h2>Sobre mí</h2>
-              <p>Soy estudiante de Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de Chiapas y me especializo en desarrollo Frontend.</p>
-              <p>
-                Apasionada por crear soluciones digitales que combinen funcionalidad, diseño y una buena experiencia de usuario.
-              </p>
-              <p>
-                Me interesa especialmente el desarrollo web y el frontend, aunque también estoy construyendo experiencia en backend, bases de datos, aplicaciones móviles y desarrollo de software. 
-              </p>
-            </div>
-            <div class="art" aria-hidden="true">
-              <div class="s a3"></div>
-              <div class="s a1"></div>
-              <div class="s a2"></div>
-            </div>
+          <h2 class="explore-title">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0l11 27 27-11-11 27 27 11-27 11 11 27-27-11-11 27-11-27-27 11 11-27L0 50l27-11L16 12l27 11z"/></svg>
+            Explora
+          </h2>
+          <div class="explore-bar">
+            <a class="topic" href="#sobre-mi">
+              <span class="thumb" style="--c: var(--sage)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+              </span>
+              Sobre mí
+            </a>
+            <a class="topic" href="#tecnologias">
+              <span class="thumb" style="--c: var(--sky)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+                <span class="badge">10+</span>
+              </span>
+              Tecnologías
+            </a>
+            <a class="topic" href="#proyectos">
+              <span class="thumb" style="--c: var(--blush)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>
+                <span class="badge">6</span>
+              </span>
+              Proyectos
+            </a>
+            <a class="topic" href="https://sunsytt.github.io">
+              <span class="thumb" style="--c: var(--butter)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+              Blog
+            </a>
+            <a class="topic" href="#contacto">
+              <span class="thumb" style="--c: var(--sage)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span class="badge">4</span>
+              </span>
+              Contacto
+            </a>
+            <span class="explore-or">o…</span>
+            <a class="btn" href="https://sunsytt.github.io">Ir al blog</a>
           </div>
         </div>
       </section>
 
-      <section id="tecnologias" style="padding-top:0">
+      <section class="split" id="sobre-mi">
+        <div class="left">
+          <div class="frame"><div>K</div></div>
+        </div>
+        <div class="right">
+          <h2>Sobre mí</h2>
+          <p>
+            Soy estudiante de Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de Chiapas. Me interesa especialmente el desarrollo frontend y el diseño de interfaces, donde puedo combinar creatividad y tecnología para crear experiencias digitales intuitivas, atractivas y funcionales.
+          </p>
+          <p>
+            Disfruto cuidar los detalles visuales, explorar ideas de diseño y encontrar un equilibrio entre estética, funcionalidad y experiencia de usuario. Creo que el diseño es una parte importante del proceso de desarrollo, porque ayuda a que la tecnología sea más clara y agradable para las personas.
+          </p>
+          <p>
+            He participado en proyectos colaborativos de desarrollo web y en aplicaciones Android. También estoy fortaleciendo mis bases en programación, estructuras de datos, consumo de APIs, persistencia de información, bases de datos y diseño de software.
+          </p>
+          <p>
+            Fuera de la programación, disfruto dibujar y leer. Son pasatiempos que me permiten explorar mi creatividad, encontrar inspiración y descubrir nuevas perspectivas.
+          </p>
+          <a class="btn" href="https://sunsytt.github.io">Leer el blog</a>
+        </div>
+      </section>
+
+      <section id="tecnologias">
         <div class="wrap">
-          <h2 class="title">Tecnologías que he usado</h2>
-          <p class="lead">Del frontend web a Android, con Java como base de mis materias.</p>
-          <div class="tech">
-            <div>
-              <h3>Web</h3>
-              <ul class="chips">
-                <li>React</li>
-                <li>Tailwind</li>
-                <li>Astro</li>
-                <li>SEO técnico</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Android</h3>
-              <ul class="chips">
-                <li>Kotlin</li>
-                <li>Jetpack Compose</li>
-                <li>StateFlow</li>
-                <li>Retrofit</li>
-                <li>MVVM</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Base y flujo de trabajo</h3>
-              <ul class="chips">
-                <li>Java</li>
-                <li>Diagramas UML</li>
-                <li>GitHub</li>
-              </ul>
-            </div>
+          <div class="panel">
+            <h2>Tecnologías y herramientas</h2>
+            <ul class="tech">
+              <li class="tech-card">
+                <span class="logo"><img src="img/tech/react.svg" alt="" width="28" height="28" loading="lazy"></span>
+                React
+                <small>Interfaces web</small>
+              </li>
+              <li class="tech-card">
+                <span class="logo"><img src="img/tech/tailwindcss.svg" alt="" width="28" height="28" loading="lazy"></span>
+                Tailwind CSS
+                <small>Estilos web</small>
+              </li>
+              <li class="tech-card">
+                <span class="logo"><img src="img/tech/kotlin.svg" alt="" width="28" height="28" loading="lazy"></span>
+                Kotlin
+                <small>Aplicaciones Android</small>
+              </li>
+              <li class="tech-card">
+                <span class="logo"><img src="img/tech/java.svg" alt="" width="28" height="28" loading="lazy"></span>
+                Java
+                <small>Programación y backend</small>
+              </li>
+              <li class="tech-card">
+                <span class="logo"><img src="img/tech/github.svg" alt="" width="28" height="28" loading="lazy"></span>
+                Git y GitHub
+                <small>Control de versiones</small>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <div class="now">
-        <div class="wrap">
-          <h2>Aprendiendo ahora</h2>
-          <ul class="chips">
-            <li>Kotlin</li>
-            <li>Android SDK</li>
-            <li>Retrofit</li>
-            <li>Jetpack Compose</li>
-            <li>StateFlow</li>
-          </ul>
+      <div class="marquee soft">
+        <div class="track">
+          <span>En desarrollo ✿</span><span>Kotlin ✿</span><span>Android SDK ✿</span><span>Retrofit ✿</span><span>Jetpack Compose ✿</span><span>StateFlow ✿</span>
+          <span aria-hidden="true">En desarrollo ✿</span><span aria-hidden="true">Kotlin ✿</span><span aria-hidden="true">Android SDK ✿</span><span aria-hidden="true">Retrofit ✿</span><span aria-hidden="true">Jetpack Compose ✿</span><span aria-hidden="true">StateFlow ✿</span>
         </div>
       </div>
 
       <section id="proyectos">
         <div class="wrap">
-          <h2 class="title">Proyectos y aprendizaje</h2>
-          <p class="lead">Una línea de tiempo de lo que he construido hasta ahora.</p>
-          <ol class="tl">
-            <li>
-              <time>2025</time>
-              <h3>Estructura de Datos</h3>
-              <p>Prácticas con arreglos en Java a partir de diagramas UML.</p>
-            </li>
-            <li>
-              <time>2025–2026</time>
-              <h3>Funlish</h3>
-              <p>Frontend de estudiante en equipo de cuatro: motor de juego, timers, progreso y perfil.</p>
-            </li>
-            <li>
-              <time>2026</time>
-              <h3>Android desde cero</h3>
-              <p>App buscadora de novelas con Kotlin y Retrofit.</p>
-            </li>
-            <li>
-              <time>2026</time>
-              <h3>App de lista de tareas</h3>
-              <p>App Android con Jetpack Compose, StateFlow y MVVM. Organiza tareas por categoría y prioridad.</p>
-            </li>
-            <li>
-              <time>2026</time>
-              <h3>Frontend Diary</h3>
-              <p>Hecho con Astro, Tailwind y SEO técnico.</p>
-            </li>
-          </ol>
+          <h2 class="title">Proyectos y experiencias</h2>
+          <p class="lead">Una selección de proyectos académicos, colaborativos y personales en los que he puesto en práctica lo aprendido.</p>
+          <div class="folds">
+            <div class="fold open">
+              <button class="tab" style="--c: var(--sage)" aria-expanded="true">Funlish</button>
+              <div class="project-body" role="region" aria-label="Funlish">
+                <div class="project-inner">
+                  <div class="art p-check"><span>2025–2026</span></div>
+                  <div class="text">
+                    <h3>Funlish</h3>
+                    <p>Plataforma educativa para reforzar el aprendizaje del inglés mediante juegos y materiales de apoyo para docentes. Participé como desarrolladora frontend dentro de un equipo multidisciplinario, trabajando en interfaces, componentes y dinámicas de juego.</p>
+                    <ul class="chips">
+                      <li>React</li><li>JavaScript</li><li>Tailwind CSS</li><li>Figma</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fold">
+              <button class="tab" style="--c: var(--blush)" aria-expanded="false">Notey</button>
+              <div class="project-body" role="region" aria-label="Notey">
+                <div class="project-inner">
+                  <div class="art p-dots"><span>2026</span></div>
+                  <div class="text">
+                    <h3>Notey</h3>
+                    <p>Aplicación Android para organizar tareas, actividades y sesiones de trabajo. Trabajé con una arquitectura organizada alrededor de ViewModel y StateFlow, interfaces con Jetpack Compose y persistencia local mediante DataStore y Kotlin Serialization.</p>
+                    <ul class="chips">
+                      <li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>StateFlow</li><li>DataStore</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fold">
+              <button class="tab" style="--c: var(--rose); --k: var(--cream);" aria-expanded="false">Aplicación móvil de exploración</button>
+              <div class="project-body" role="region" aria-label="Aplicación móvil de exploración">
+                <div class="project-inner">
+                  <div class="art p-dots"><span>2026</span></div>
+                  <div class="text">
+                    <h3>Aplicación móvil de exploración</h3>
+                    <p>Propuesta de aplicación Android orientada al registro de lugares visitados. El diseño funcional considera ubicación GPS, seguimiento de recorridos, brújula o sensores del dispositivo, captura de fotografías y notificaciones, con separación de responsabilidades mediante MVVM.</p>
+                    <ul class="chips">
+                      <li>Kotlin</li><li>Android SDK</li><li>Jetpack Compose</li><li>StateFlow</li><li>GPS</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fold">
+              <button class="tab" style="--c: var(--night); --k: var(--cream);" aria-expanded="false">Frontend Diary</button>
+              <div class="project-body" role="region" aria-label="Frontend Diary">
+                <div class="project-inner">
+                  <div class="art p-check"><span>2026</span></div>
+                  <div class="text">
+                    <h3>Sunsytt Journal</h3>
+                    <p>Blog personal en el que documento mi proceso de aprendizaje en programación, explico conceptos y comparto avances, reflexiones y proyectos. También funciona como espacio para practicar estructura de contenidos, diseño responsive y SEO.</p>
+                    <ul class="chips">
+                      <li>Astro</li><li>Tailwind CSS</li><li>SEO</li><li>Markdown</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fold">
+              <button class="tab" style="--c: var(--blush)" aria-expanded="false">NASA Space Apps Challenge</button>
+              <div class="project-body" role="region" aria-label="NASA Space Apps Challenge">
+                <div class="project-inner">
+                  <div class="art p-stripe"><span>2026</span></div>
+                  <div class="text">
+                    <h3>NASA Space Apps Challenge 2026</h3>
+                    <p>Participación en la ideación de una propuesta relacionada con misiones lunares CLPS. El concepto contempla un catálogo de sitios de aterrizaje, consulta de información y comparación de ubicaciones, con énfasis en investigación, colaboración y comunicación de la solución.</p>
+                    <ul class="chips">
+                      <li>Investigación</li><li>Trabajo en equipo</li><li>Prototipado</li><li>CLPS</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="contact" id="contacto">
-        <div class="wrap box">
-          <div>
-            <h2 class="title">Contacto</h2>
-            <p class="lead" style="margin:0">Si quieres colaborar, revisar mi código o conversar sobre frontend, escríbeme.</p>
+      <section class="diary p-stripe">
+        <div class="wrap">
+          <div class="box">
+            <h2>Sunsytt Journal</h2>
+            <p>Lo que aprendo, lo documento.</p>
+            <a class="btn" href="https://sunsytt.github.io">Ir al blog</a>
           </div>
-          <div class="links">
-            <a href="https://github.com/sunsytt" rel="noopener">GitHub <span>github.com/sunsytt</span></a>
-            <a href="mailto:tu-correo@ejemplo.com">Correo <span>katialuisanchez.49@gmail.com</span></a>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="wrap">
+          <h2 class="title">Contacto</h2>
+          <p class="lead">
+            Si quieres colaborar, conocer alguno de mis proyectos o conversar sobre desarrollo de software, será un gusto conectar.
+          </p>
+          <div class="circles">
+            <a href="https://github.com/sunsytt" rel="noopener">
+              <span class="circle" style="--c: var(--blush)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
+              <strong>GitHub</strong>
+              <small>github.com/sunsytt</small>
+            </a>
+            <a href="mailto:katialuisanchez.49@gmail.com">
+              <span class="circle" style="--c: var(--sage)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+              <strong>Correo</strong>
+              <small>Escríbeme</small>
+            </a>
+            <a href="https://www.linkedin.com/in/katia-luis-sanchez-8448ba436" rel="noopener">
+              <span class="circle" style="--c: var(--sky)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+              <strong>LinkedIn</strong>
+              <small>Conectemos</small>
+            </a>
+            <a href="https://sunsytt.github.io">
+              <span class="circle" style="--c: var(--butter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+              <strong>Sunsytt Journal</strong>
+              <small>Mi blog</small>
+            </a>
           </div>
         </div>
       </section>
@@ -179,8 +315,50 @@
 
     <footer>
       <div class="wrap">
-        <span>Katia · Universidad Politécnica de Chiapas</span>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="#inicio">Katia</a>
+            <p>Estudiante de Tecnologías de la Información e Innovación Digital en la UPChiapas.</p>
+            <div class="socials">
+              <a href="https://github.com/sunsytt" aria-label="GitHub" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+              <a href="https://www.linkedin.com/in/katia-luis-sanchez-8448ba436" aria-label="LinkedIn" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="mailto:katialuisanchez.49@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+              <a href="https://sunsytt.github.io" aria-label="Frontend Diary" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a>
+            </div>
+          </div>
+          <div>
+            <h3>Navegación</h3>
+            <ul>
+              <li><a href="#sobre-mi">Sobre mí</a></li>
+              <li><a href="#tecnologias">Tecnologías</a></li>
+              <li><a href="#proyectos">Proyectos</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Más</h3>
+            <ul>
+              <li><a href="https://sunsytt.github.io">Frontend Diary</a></li>
+              <li><a href="https://github.com/sunsytt" rel="noopener">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/katia-luis-sanchez-8448ba436" rel="noopener">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Escríbeme</h3>
+            <ul>
+              <li><a href="mailto:katialuisanchez.49@gmail.com">katialuisanchez.49@gmail.com</a></li>
+              <li>Tuxtla Gutiérrez, Chiapas</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> Katia · Universidad Politécnica de Chiapas</span>
+          <a href="#inicio">Volver arriba ↑</a>
+        </div>
       </div>
     </footer>
+
+    <script src="js/projects.js"></script>
+    <script src="js/footer.js"></script>
   </body>
 </html>

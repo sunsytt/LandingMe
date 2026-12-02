@@ -1,38 +1,52 @@
-/* Sección de contacto */
+/* Contacto: círculos que redirigen al enlace */
 
-.contact {
-  background: var(--card);
-  border-top: 1px solid var(--line);
-}
-
-.contact .box {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.links {
-  display: grid;
-  gap: 12px;
-}
-
-.links a {
+.circles {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 20px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px 56px;
+}
+
+.circles a {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 130px;
+  text-align: center;
   text-decoration: none;
-  background: var(--bg);
 }
 
-.links a span {
-  color: var(--muted);
-  font-size: .9rem;
+.circles .circle {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 2px solid var(--night);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.links a:hover {
-  border-color: var(--ink);
+.circles a:hover .circle {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 6px 0 var(--night);
+}
+
+.circles svg {
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: var(--night);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.circles strong {
+  font: 600 1rem Fraunces, serif;
+}
+
+.circles small {
+  font-size: 0.82rem;
+  opacity: 0.85;
 }
